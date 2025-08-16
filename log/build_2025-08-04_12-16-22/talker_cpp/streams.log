@@ -1,0 +1,63 @@
+[0.011s] Invoking command in '/home/gleb/ros2_ws/build/talker_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/talker_cpp -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/talker_cpp
+[0.087s] -- The C compiler identification is GNU 13.3.0
+[0.173s] -- The CXX compiler identification is GNU 13.3.0
+[0.205s] -- Detecting C compiler ABI info
+[0.321s] -- Detecting C compiler ABI info - done
+[0.331s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.332s] -- Detecting C compile features
+[0.332s] -- Detecting C compile features - done
+[0.346s] -- Detecting CXX compiler ABI info
+[0.478s] -- Detecting CXX compiler ABI info - done
+[0.488s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.488s] -- Detecting CXX compile features
+[0.489s] -- Detecting CXX compile features - done
+[0.494s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.704s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.854s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.920s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.939s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.964s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.989s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.097s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.103s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.232s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.257s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.284s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.390s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.413s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.546s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.546s] -- Configured cppcheck include dirs: 
+[1.546s] -- Configured cppcheck exclude dirs and/or files: 
+[1.547s] -- Added test 'lint_cmake' to check CMake code style
+[1.548s] -- Added test 'uncrustify' to check C / C++ code style
+[1.548s] -- Configured uncrustify additional arguments: 
+[1.549s] -- Added test 'xmllint' to check XML markup files
+[1.551s] -- Configuring done (1.5s)
+[1.562s] -- Generating done (0.0s)
+[1.566s] -- Build files have been written to: /home/gleb/ros2_ws/build/talker_cpp
+[1.579s] Invoked command in '/home/gleb/ros2_ws/build/talker_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/talker_cpp -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/talker_cpp
+[1.581s] Invoking command in '/home/gleb/ros2_ws/build/talker_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/talker_cpp -- -j12 -l12
+[1.652s] [ 50%] [32mBuilding CXX object CMakeFiles/talker_node.dir/src/talker_node.cpp.o[0m
+[6.022s] [100%] [32m[1mLinking CXX executable talker_node[0m
+[6.266s] [100%] Built target talker_node
+[6.290s] Invoked command in '/home/gleb/ros2_ws/build/talker_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/talker_cpp -- -j12 -l12
+[6.312s] Invoking command in '/home/gleb/ros2_ws/build/talker_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/talker_cpp
+[6.327s] -- Install configuration: ""
+[6.327s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/lib/talker_cpp/talker_node
+[6.329s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/talker_cpp/lib/talker_cpp/talker_node" to ""
+[6.329s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/ament_index/resource_index/package_run_dependencies/talker_cpp
+[6.329s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/ament_index/resource_index/parent_prefix_path/talker_cpp
+[6.330s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/ament_prefix_path.sh
+[6.330s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/ament_prefix_path.dsv
+[6.330s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/path.sh
+[6.330s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/path.dsv
+[6.331s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.bash
+[6.331s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.sh
+[6.331s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.zsh
+[6.332s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.dsv
+[6.332s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/package.dsv
+[6.332s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/ament_index/resource_index/packages/talker_cpp
+[6.332s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/cmake/talker_cppConfig.cmake
+[6.333s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/cmake/talker_cppConfig-version.cmake
+[6.333s] -- Installing: /home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/package.xml
+[6.336s] Invoked command in '/home/gleb/ros2_ws/build/talker_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/talker_cpp

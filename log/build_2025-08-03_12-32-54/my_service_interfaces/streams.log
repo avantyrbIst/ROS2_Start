@@ -1,0 +1,234 @@
+[0.012s] Invoking command in '/home/gleb/ros2_ws/build/my_service_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_service_interfaces -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_service_interfaces
+[0.273s] -- The C compiler identification is GNU 13.3.0
+[0.437s] -- The CXX compiler identification is GNU 13.3.0
+[0.486s] -- Detecting C compiler ABI info
+[0.664s] -- Detecting C compiler ABI info - done
+[0.689s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.691s] -- Detecting C compile features
+[0.691s] -- Detecting C compile features - done
+[0.708s] -- Detecting CXX compiler ABI info
+[0.851s] -- Detecting CXX compiler ABI info - done
+[0.876s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.876s] -- Detecting CXX compile features
+[0.878s] -- Detecting CXX compile features - done
+[0.905s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.113s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.250s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.260s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.337s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.394s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.212s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.778s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.589s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.598s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.768s] -- Found PythonExtra: /usr/bin/python3  
+[4.337s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[4.406s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.454s] -- Added test 'lint_cmake' to check CMake code style
+[4.455s] -- Added test 'xmllint' to check XML markup files
+[4.459s] -- Configuring done (4.4s)
+[4.496s] -- Generating done (0.0s)
+[4.508s] -- Build files have been written to: /home/gleb/ros2_ws/build/my_service_interfaces
+[4.523s] Invoked command in '/home/gleb/ros2_ws/build/my_service_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_service_interfaces -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_service_interfaces
+[4.526s] Invoking command in '/home/gleb/ros2_ws/build/my_service_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_service_interfaces -- -j12 -l12
+[4.607s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[4.608s] [  2%] Built target ament_cmake_python_copy_my_service_interfaces
+[4.809s] [  2%] Built target my_service_interfaces__rosidl_generator_type_description
+[4.827s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.839s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.867s] running egg_info
+[4.868s] creating my_service_interfaces.egg-info
+[4.895s] writing my_service_interfaces.egg-info/PKG-INFO
+[4.895s] writing dependency_links to my_service_interfaces.egg-info/dependency_links.txt
+[4.895s] writing top-level names to my_service_interfaces.egg-info/top_level.txt
+[4.896s] writing manifest file 'my_service_interfaces.egg-info/SOURCES.txt'
+[4.977s] reading manifest file 'my_service_interfaces.egg-info/SOURCES.txt'
+[4.977s] writing manifest file 'my_service_interfaces.egg-info/SOURCES.txt'
+[5.019s] [  8%] Built target ament_cmake_python_build_my_service_interfaces_egg
+[5.113s] [  8%] Built target my_service_interfaces__cpp
+[5.128s] [ 11%] [32mBuilding C object CMakeFiles/my_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_service_interfaces/srv/detail/set_velocity__description.c.o[0m
+[5.129s] [ 14%] [32mBuilding C object CMakeFiles/my_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_service_interfaces/srv/detail/set_velocity__functions.c.o[0m
+[5.134s] [ 17%] [32mBuilding C object CMakeFiles/my_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_service_interfaces/srv/detail/set_velocity__type_support.c.o[0m
+[5.242s] [ 20%] [32m[1mLinking C shared library libmy_service_interfaces__rosidl_generator_c.so[0m
+[5.304s] [ 20%] Built target my_service_interfaces__rosidl_generator_c
+[5.317s] [ 26%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.317s] [ 26%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[5.319s] [ 29%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.321s] [ 32%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.321s] [ 35%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.325s] [ 38%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.554s] [ 41%] [32mBuilding CXX object CMakeFiles/my_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_service_interfaces/srv/set_velocity__type_support.cpp.o[0m
+[5.558s] [ 44%] [32mBuilding CXX object CMakeFiles/my_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_service_interfaces/srv/set_velocity__type_support.cpp.o[0m
+[5.580s] [ 47%] [32mBuilding CXX object CMakeFiles/my_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_service_interfaces/srv/detail/set_velocity__type_support.cpp.o[0m
+[5.592s] [ 50%] [32mBuilding C object CMakeFiles/my_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_service_interfaces/srv/detail/set_velocity__type_support.c.o[0m
+[5.628s] [ 52%] [32mBuilding CXX object CMakeFiles/my_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_service_interfaces/srv/detail/dds_fastrtps/set_velocity__type_support.cpp.o[0m
+[5.630s] [ 55%] [32mBuilding CXX object CMakeFiles/my_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_service_interfaces/srv/detail/set_velocity__type_support_c.cpp.o[0m
+[5.634s] [ 58%] [32m[1mLinking CXX shared library libmy_service_interfaces__rosidl_typesupport_c.so[0m
+[5.649s] [ 61%] [32m[1mLinking C shared library libmy_service_interfaces__rosidl_typesupport_introspection_c.so[0m
+[5.687s] [ 61%] Built target my_service_interfaces__rosidl_typesupport_introspection_c
+[5.688s] [ 61%] Built target my_service_interfaces__rosidl_typesupport_c
+[5.998s] [ 64%] [32m[1mLinking CXX shared library libmy_service_interfaces__rosidl_typesupport_cpp.so[0m
+[6.017s] [ 67%] [32m[1mLinking CXX shared library libmy_service_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[6.112s] [ 67%] Built target my_service_interfaces__rosidl_typesupport_cpp
+[6.122s] [ 67%] Built target my_service_interfaces__rosidl_typesupport_introspection_cpp
+[6.143s] [ 70%] [32m[1mLinking CXX shared library libmy_service_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[6.241s] [ 73%] [32m[1mLinking CXX shared library libmy_service_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[6.246s] [ 73%] Built target my_service_interfaces__rosidl_typesupport_fastrtps_c
+[6.352s] [ 73%] Built target my_service_interfaces__rosidl_typesupport_fastrtps_cpp
+[6.388s] [ 73%] Built target my_service_interfaces
+[6.419s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.778s] [ 76%] Built target my_service_interfaces__py
+[6.819s] [ 79%] [32mBuilding C object CMakeFiles/my_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_service_interfaces/srv/_set_velocity_s.c.o[0m
+[7.014s] [ 82%] [32m[1mLinking C shared library libmy_service_interfaces__rosidl_generator_py.so[0m
+[7.088s] [ 82%] Built target my_service_interfaces__rosidl_generator_py
+[7.110s] [ 88%] [32mBuilding C object CMakeFiles/my_service_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/my_service_interfaces/_my_service_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[7.110s] [ 91%] [32mBuilding C object CMakeFiles/my_service_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/my_service_interfaces/_my_service_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[7.110s] [ 91%] [32mBuilding C object CMakeFiles/my_service_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/my_service_interfaces/_my_service_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[7.219s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_c.so[0m
+[7.222s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[7.228s] [100%] [32m[1mLinking C shared module rosidl_generator_py/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[7.262s] [100%] Built target my_service_interfaces_s__rosidl_typesupport_c
+[7.266s] [100%] Built target my_service_interfaces_s__rosidl_typesupport_introspection_c
+[7.274s] [100%] Built target my_service_interfaces_s__rosidl_typesupport_fastrtps_c
+[7.297s] Invoked command in '/home/gleb/ros2_ws/build/my_service_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_service_interfaces -- -j12 -l12
+[7.318s] Invoking command in '/home/gleb/ros2_ws/build/my_service_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_service_interfaces
+[7.328s] -- Install configuration: ""
+[7.329s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/ament_index/resource_index/rosidl_interfaces/my_service_interfaces
+[7.329s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/srv/SetVelocity.json
+[7.329s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces
+[7.330s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv
+[7.330s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/set_velocity.h
+[7.330s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail
+[7.330s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__struct.h
+[7.330s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__description.c
+[7.331s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__type_support.h
+[7.331s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__type_support.c
+[7.331s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__functions.c
+[7.331s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__functions.h
+[7.331s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg
+[7.332s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg/rosidl_generator_c__visibility_control.h
+[7.332s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/library_path.sh
+[7.332s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/library_path.dsv
+[7.332s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_generator_c.so
+[7.333s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_generator_c.so" to ""
+[7.334s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces
+[7.334s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv
+[7.334s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail
+[7.334s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__rosidl_typesupport_fastrtps_c.h
+[7.334s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg
+[7.334s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[7.335s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_fastrtps_c.so
+[7.335s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[7.335s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces
+[7.335s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv
+[7.335s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail
+[7.335s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__rosidl_typesupport_introspection_c.h
+[7.336s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__type_support.c
+[7.336s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg
+[7.336s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[7.336s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_introspection_c.so
+[7.337s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[7.337s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_c.so
+[7.337s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_c.so" to ""
+[7.337s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces
+[7.338s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv
+[7.338s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/set_velocity.hpp
+[7.338s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail
+[7.338s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__traits.hpp
+[7.338s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__builder.hpp
+[7.339s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__type_support.hpp
+[7.339s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__struct.hpp
+[7.339s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg
+[7.339s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[7.339s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces
+[7.339s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv
+[7.340s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail
+[7.340s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__rosidl_typesupport_fastrtps_cpp.hpp
+[7.340s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/dds_fastrtps
+[7.340s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg
+[7.340s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[7.340s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[7.341s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[7.341s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces
+[7.341s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv
+[7.341s] -- Up-to-date: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail
+[7.342s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__rosidl_typesupport_introspection_cpp.hpp
+[7.342s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/include/my_service_interfaces/my_service_interfaces/srv/detail/set_velocity__type_support.cpp
+[7.342s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_introspection_cpp.so
+[7.343s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[7.343s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_cpp.so
+[7.344s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_typesupport_cpp.so" to ""
+[7.344s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/pythonpath.sh
+[7.344s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/pythonpath.dsv
+[7.344s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces-0.0.0-py3.12.egg-info
+[7.344s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[7.345s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[7.345s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[7.345s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[7.345s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces
+[7.345s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/_my_service_interfaces_s.ep.rosidl_typesupport_c.c
+[7.346s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_c.so
+[7.346s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/_my_service_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[7.346s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_introspection_c.so
+[7.346s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/__init__.py
+[7.346s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/srv
+[7.347s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/srv/__init__.py
+[7.347s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/srv/_set_velocity.py
+[7.347s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/srv/_set_velocity_s.c
+[7.347s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[7.347s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/_my_service_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[7.411s] Listing '/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces'...
+[7.411s] Compiling '/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/__init__.py'...
+[7.411s] Listing '/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/srv'...
+[7.411s] Compiling '/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/srv/__init__.py'...
+[7.412s] Compiling '/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/srv/_set_velocity.py'...
+[7.421s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[7.422s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[7.422s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_introspection_c.so
+[7.423s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[7.423s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_c.so
+[7.424s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages/my_service_interfaces/my_service_interfaces_s__rosidl_typesupport_c.so" to ""
+[7.424s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_generator_py.so
+[7.425s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_service_interfaces/lib/libmy_service_interfaces__rosidl_generator_py.so" to ""
+[7.425s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/srv/SetVelocity.idl
+[7.425s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/srv/SetVelocity.srv
+[7.425s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/ament_index/resource_index/package_run_dependencies/my_service_interfaces
+[7.426s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/ament_index/resource_index/parent_prefix_path/my_service_interfaces
+[7.426s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/ament_prefix_path.sh
+[7.426s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/ament_prefix_path.dsv
+[7.426s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/path.sh
+[7.426s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/environment/path.dsv
+[7.427s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/local_setup.bash
+[7.427s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/local_setup.sh
+[7.427s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/local_setup.zsh
+[7.427s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/local_setup.dsv
+[7.428s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/package.dsv
+[7.428s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/ament_index/resource_index/packages/my_service_interfaces
+[7.428s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_generator_cExport.cmake
+[7.428s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_generator_cExport-noconfig.cmake
+[7.429s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[7.429s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[7.429s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[7.429s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[7.429s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_cExport.cmake
+[7.430s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[7.430s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_generator_cppExport.cmake
+[7.430s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[7.430s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[7.430s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[7.431s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[7.431s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_cppExport.cmake
+[7.431s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[7.431s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_generator_pyExport.cmake
+[7.431s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/export_my_service_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[7.432s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/rosidl_cmake-extras.cmake
+[7.432s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.432s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.432s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[7.432s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[7.433s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[7.433s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[7.433s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfacesConfig.cmake
+[7.433s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/cmake/my_service_interfacesConfig-version.cmake
+[7.434s] -- Installing: /home/gleb/ros2_ws/install/my_service_interfaces/share/my_service_interfaces/package.xml
+[7.437s] Invoked command in '/home/gleb/ros2_ws/build/my_service_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_service_interfaces

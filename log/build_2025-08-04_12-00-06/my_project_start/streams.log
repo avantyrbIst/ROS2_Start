@@ -1,0 +1,19 @@
+[2.809s] Invoking command in '/home/gleb/ros2_ws/src/my_project_start': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_project_start/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_project_start/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_project_start build --build-base /home/gleb/ros2_ws/build/my_project_start/build install --record /home/gleb/ros2_ws/build/my_project_start/install.log --single-version-externally-managed install_data
+[3.427s] running egg_info
+[3.473s] writing ../../build/my_project_start/my_project_start.egg-info/PKG-INFO
+[3.474s] writing dependency_links to ../../build/my_project_start/my_project_start.egg-info/dependency_links.txt
+[3.474s] writing requirements to ../../build/my_project_start/my_project_start.egg-info/requires.txt
+[3.475s] writing top-level names to ../../build/my_project_start/my_project_start.egg-info/top_level.txt
+[3.569s] reading manifest file '../../build/my_project_start/my_project_start.egg-info/SOURCES.txt'
+[3.570s] writing manifest file '../../build/my_project_start/my_project_start.egg-info/SOURCES.txt'
+[3.571s] running build
+[3.571s] running build_py
+[3.572s] running install
+[3.582s] running install_lib
+[3.632s] running install_data
+[3.632s] running install_egg_info
+[3.679s] removing '/home/gleb/ros2_ws/install/my_project_start/lib/python3.12/site-packages/my_project_start-0.0.0-py3.12.egg-info' (and everything under it)
+[3.680s] Copying ../../build/my_project_start/my_project_start.egg-info to /home/gleb/ros2_ws/install/my_project_start/lib/python3.12/site-packages/my_project_start-0.0.0-py3.12.egg-info
+[3.681s] running install_scripts
+[3.893s] writing list of installed files to '/home/gleb/ros2_ws/build/my_project_start/install.log'
+[3.936s] Invoked command in '/home/gleb/ros2_ws/src/my_project_start' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_project_start/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_project_start/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_project_start build --build-base /home/gleb/ros2_ws/build/my_project_start/build install --record /home/gleb/ros2_ws/build/my_project_start/install.log --single-version-externally-managed install_data

@@ -1,0 +1,10 @@
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/uninstall.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/talker_cpp_uninstall.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/talker_node.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/test.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/edit_cache.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/rebuild_cache.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/list_install_components.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/install.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/install/local.dir
+/home/gleb/ros2_ws/build/talker_cpp/CMakeFiles/install/strip.dir

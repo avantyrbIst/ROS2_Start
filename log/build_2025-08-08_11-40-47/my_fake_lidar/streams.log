@@ -1,0 +1,21 @@
+[3.554s] Invoking command in '/home/gleb/ros2_ws/src/my_fake_lidar': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_fake_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_fake_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_fake_lidar build --build-base /home/gleb/ros2_ws/build/my_fake_lidar/build install --record /home/gleb/ros2_ws/build/my_fake_lidar/install.log --single-version-externally-managed install_data
+[4.273s] running egg_info
+[4.325s] writing ../../build/my_fake_lidar/my_fake_lidar.egg-info/PKG-INFO
+[4.325s] writing dependency_links to ../../build/my_fake_lidar/my_fake_lidar.egg-info/dependency_links.txt
+[4.329s] writing entry points to ../../build/my_fake_lidar/my_fake_lidar.egg-info/entry_points.txt
+[4.329s] writing requirements to ../../build/my_fake_lidar/my_fake_lidar.egg-info/requires.txt
+[4.330s] writing top-level names to ../../build/my_fake_lidar/my_fake_lidar.egg-info/top_level.txt
+[4.439s] reading manifest file '../../build/my_fake_lidar/my_fake_lidar.egg-info/SOURCES.txt'
+[4.441s] writing manifest file '../../build/my_fake_lidar/my_fake_lidar.egg-info/SOURCES.txt'
+[4.442s] running build
+[4.442s] running build_py
+[4.443s] running install
+[4.457s] running install_lib
+[4.522s] running install_data
+[4.522s] running install_egg_info
+[4.582s] removing '/home/gleb/ros2_ws/install/my_fake_lidar/lib/python3.12/site-packages/my_fake_lidar-0.0.0-py3.12.egg-info' (and everything under it)
+[4.583s] Copying ../../build/my_fake_lidar/my_fake_lidar.egg-info to /home/gleb/ros2_ws/install/my_fake_lidar/lib/python3.12/site-packages/my_fake_lidar-0.0.0-py3.12.egg-info
+[4.585s] running install_scripts
+[4.942s] Installing fake_lidar script to /home/gleb/ros2_ws/install/my_fake_lidar/lib/my_fake_lidar
+[4.942s] writing list of installed files to '/home/gleb/ros2_ws/build/my_fake_lidar/install.log'
+[5.032s] Invoked command in '/home/gleb/ros2_ws/src/my_fake_lidar' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_fake_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_fake_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_fake_lidar build --build-base /home/gleb/ros2_ws/build/my_fake_lidar/build install --record /home/gleb/ros2_ws/build/my_fake_lidar/install.log --single-version-externally-managed install_data

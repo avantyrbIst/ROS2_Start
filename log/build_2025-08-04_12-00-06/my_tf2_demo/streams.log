@@ -1,0 +1,47 @@
+[2.718s] Invoking command in '/home/gleb/ros2_ws/src/my_tf2_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_tf2_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_tf2_demo build --build-base /home/gleb/ros2_ws/build/my_tf2_demo/build install --record /home/gleb/ros2_ws/build/my_tf2_demo/install.log --single-version-externally-managed install_data
+[3.226s] running egg_info
+[3.226s] creating ../../build/my_tf2_demo/my_tf2_demo.egg-info
+[3.271s] writing ../../build/my_tf2_demo/my_tf2_demo.egg-info/PKG-INFO
+[3.271s] writing dependency_links to ../../build/my_tf2_demo/my_tf2_demo.egg-info/dependency_links.txt
+[3.272s] writing entry points to ../../build/my_tf2_demo/my_tf2_demo.egg-info/entry_points.txt
+[3.272s] writing requirements to ../../build/my_tf2_demo/my_tf2_demo.egg-info/requires.txt
+[3.273s] writing top-level names to ../../build/my_tf2_demo/my_tf2_demo.egg-info/top_level.txt
+[3.273s] writing manifest file '../../build/my_tf2_demo/my_tf2_demo.egg-info/SOURCES.txt'
+[3.362s] reading manifest file '../../build/my_tf2_demo/my_tf2_demo.egg-info/SOURCES.txt'
+[3.363s] writing manifest file '../../build/my_tf2_demo/my_tf2_demo.egg-info/SOURCES.txt'
+[3.364s] running build
+[3.364s] running build_py
+[3.364s] creating /home/gleb/ros2_ws/build/my_tf2_demo/build
+[3.364s] creating /home/gleb/ros2_ws/build/my_tf2_demo/build/lib
+[3.364s] creating /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo
+[3.365s] copying my_tf2_demo/spawn_second_turtle.py -> /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo
+[3.365s] copying my_tf2_demo/turtle_tf2_listener.py -> /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo
+[3.365s] copying my_tf2_demo/__init__.py -> /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo
+[3.365s] copying my_tf2_demo/turtle_tf2_broadcaster.py -> /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo
+[3.366s] running install
+[3.376s] running install_lib
+[3.425s] creating /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo
+[3.426s] copying /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo/spawn_second_turtle.py -> /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo
+[3.426s] copying /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo/turtle_tf2_listener.py -> /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo
+[3.426s] copying /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo/__init__.py -> /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo
+[3.426s] copying /home/gleb/ros2_ws/build/my_tf2_demo/build/lib/my_tf2_demo/turtle_tf2_broadcaster.py -> /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo
+[3.427s] byte-compiling /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo/spawn_second_turtle.py to spawn_second_turtle.cpython-312.pyc
+[3.428s] byte-compiling /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo/turtle_tf2_listener.py to turtle_tf2_listener.cpython-312.pyc
+[3.429s] byte-compiling /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo/__init__.py to __init__.cpython-312.pyc
+[3.429s] byte-compiling /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo/turtle_tf2_broadcaster.py to turtle_tf2_broadcaster.cpython-312.pyc
+[3.430s] running install_data
+[3.431s] creating /home/gleb/ros2_ws/install/my_tf2_demo/share/ament_index
+[3.431s] creating /home/gleb/ros2_ws/install/my_tf2_demo/share/ament_index/resource_index
+[3.431s] creating /home/gleb/ros2_ws/install/my_tf2_demo/share/ament_index/resource_index/packages
+[3.432s] copying resource/my_tf2_demo -> /home/gleb/ros2_ws/install/my_tf2_demo/share/ament_index/resource_index/packages
+[3.432s] copying package.xml -> /home/gleb/ros2_ws/install/my_tf2_demo/share/my_tf2_demo
+[3.432s] creating /home/gleb/ros2_ws/install/my_tf2_demo/share/my_tf2_demo/launch
+[3.433s] copying launch/tf2_turtlesim.launch.py -> /home/gleb/ros2_ws/install/my_tf2_demo/share/my_tf2_demo/launch
+[3.433s] running install_egg_info
+[3.481s] Copying ../../build/my_tf2_demo/my_tf2_demo.egg-info to /home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages/my_tf2_demo-0.0.0-py3.12.egg-info
+[3.483s] running install_scripts
+[3.787s] Installing spawn_second_turtle script to /home/gleb/ros2_ws/install/my_tf2_demo/lib/my_tf2_demo
+[3.787s] Installing turtle_tf2_broadcaster script to /home/gleb/ros2_ws/install/my_tf2_demo/lib/my_tf2_demo
+[3.787s] Installing turtle_tf2_listener script to /home/gleb/ros2_ws/install/my_tf2_demo/lib/my_tf2_demo
+[3.788s] writing list of installed files to '/home/gleb/ros2_ws/build/my_tf2_demo/install.log'
+[3.857s] Invoked command in '/home/gleb/ros2_ws/src/my_tf2_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_tf2_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_tf2_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_tf2_demo build --build-base /home/gleb/ros2_ws/build/my_tf2_demo/build install --record /home/gleb/ros2_ws/build/my_tf2_demo/install.log --single-version-externally-managed install_data
