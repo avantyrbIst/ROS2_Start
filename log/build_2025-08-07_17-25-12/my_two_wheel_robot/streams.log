@@ -1,0 +1,53 @@
+[1.463s] Invoking command in '/home/gleb/ros2_ws/build/my_two_wheel_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_two_wheel_robot -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_two_wheel_robot
+[1.765s] -- The C compiler identification is GNU 13.3.0
+[1.765s] -- The CXX compiler identification is GNU 13.3.0
+[1.770s] -- Detecting C compiler ABI info
+[1.999s] -- Detecting C compiler ABI info - done
+[2.024s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.025s] -- Detecting C compile features
+[2.025s] -- Detecting C compile features - done
+[2.048s] -- Detecting CXX compiler ABI info
+[2.270s] -- Detecting CXX compiler ABI info - done
+[2.289s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.291s] -- Detecting CXX compile features
+[2.291s] -- Detecting CXX compile features - done
+[2.298s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.515s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.719s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.957s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.957s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.962s] -- Added test 'lint_cmake' to check CMake code style
+[2.966s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.970s] -- Added test 'xmllint' to check XML markup files
+[2.983s] -- Configuring done (1.5s)
+[2.991s] -- Generating done (0.0s)
+[2.998s] -- Build files have been written to: /home/gleb/ros2_ws/build/my_two_wheel_robot
+[3.019s] Invoked command in '/home/gleb/ros2_ws/build/my_two_wheel_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_two_wheel_robot -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_two_wheel_robot
+[3.021s] Invoking command in '/home/gleb/ros2_ws/build/my_two_wheel_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_two_wheel_robot -- -j12 -l12
+[3.173s] Invoked command in '/home/gleb/ros2_ws/build/my_two_wheel_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_two_wheel_robot -- -j12 -l12
+[3.197s] Invoking command in '/home/gleb/ros2_ws/build/my_two_wheel_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_two_wheel_robot
+[3.200s] -- Install configuration: ""
+[3.200s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/launch
+[3.200s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/launch/two_wheel_robot.launch.py
+[3.200s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/urdf
+[3.200s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/urdf/my_two_wheel_robot.urdf.xacro
+[3.201s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/config
+[3.201s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/config/diff_drive_controllers.yaml
+[3.201s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/rviz
+[3.201s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/rviz/urdf.rviz
+[3.205s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/ament_index/resource_index/package_run_dependencies/my_two_wheel_robot
+[3.205s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/ament_index/resource_index/parent_prefix_path/my_two_wheel_robot
+[3.206s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/ament_prefix_path.sh
+[3.207s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/ament_prefix_path.dsv
+[3.209s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/path.sh
+[3.209s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/path.dsv
+[3.209s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.bash
+[3.209s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.sh
+[3.209s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.zsh
+[3.212s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.dsv
+[3.212s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/package.dsv
+[3.212s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/ament_index/resource_index/packages/my_two_wheel_robot
+[3.212s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/cmake/my_two_wheel_robotConfig.cmake
+[3.215s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/cmake/my_two_wheel_robotConfig-version.cmake
+[3.215s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/package.xml
+[3.228s] Invoked command in '/home/gleb/ros2_ws/build/my_two_wheel_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_two_wheel_robot

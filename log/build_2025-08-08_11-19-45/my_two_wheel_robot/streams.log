@@ -1,0 +1,28 @@
+[2.133s] Invoking command in '/home/gleb/ros2_ws/build/my_two_wheel_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_fake_lidar:/home/gleb/ros2_ws/install/my_path_publisher:/home/gleb/ros2_ws/install/twist_converter:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_two_wheel_robot -- -j12 -l12
+[2.266s] Invoked command in '/home/gleb/ros2_ws/build/my_two_wheel_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_fake_lidar:/home/gleb/ros2_ws/install/my_path_publisher:/home/gleb/ros2_ws/install/twist_converter:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_two_wheel_robot -- -j12 -l12
+[2.269s] Invoking command in '/home/gleb/ros2_ws/build/my_two_wheel_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_fake_lidar:/home/gleb/ros2_ws/install/my_path_publisher:/home/gleb/ros2_ws/install/twist_converter:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_two_wheel_robot
+[2.321s] -- Install configuration: ""
+[2.321s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/launch
+[2.322s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/launch/two_wheel_robot.launch.py
+[2.322s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/urdf
+[2.322s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/urdf/my_two_wheel_robot.urdf.xacro
+[2.322s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/config
+[2.323s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/config/diff_drive_controllers.yaml
+[2.323s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/rviz
+[2.323s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/rviz/urdf.rviz
+[2.323s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/ament_index/resource_index/package_run_dependencies/my_two_wheel_robot
+[2.323s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/ament_index/resource_index/parent_prefix_path/my_two_wheel_robot
+[2.323s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/ament_prefix_path.sh
+[2.323s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/ament_prefix_path.dsv
+[2.324s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/path.sh
+[2.324s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/environment/path.dsv
+[2.324s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.bash
+[2.324s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.sh
+[2.324s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.zsh
+[2.325s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/local_setup.dsv
+[2.325s] -- Installing: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/package.dsv
+[2.325s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/ament_index/resource_index/packages/my_two_wheel_robot
+[2.325s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/cmake/my_two_wheel_robotConfig.cmake
+[2.325s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/cmake/my_two_wheel_robotConfig-version.cmake
+[2.325s] -- Up-to-date: /home/gleb/ros2_ws/install/my_two_wheel_robot/share/my_two_wheel_robot/package.xml
+[2.415s] Invoked command in '/home/gleb/ros2_ws/build/my_two_wheel_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_fake_lidar:/home/gleb/ros2_ws/install/my_path_publisher:/home/gleb/ros2_ws/install/twist_converter:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/my_tf2_demo:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_project_start:/home/gleb/ros2_ws/install/my_calculate_action:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_two_wheel_robot

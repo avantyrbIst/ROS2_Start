@@ -1,0 +1,25 @@
+[1.364s] Invoking command in '/home/gleb/ros2_ws/src/my_service_server': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_service_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/talker/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/listener/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_service_server build --build-base /home/gleb/ros2_ws/build/my_service_server/build install --record /home/gleb/ros2_ws/build/my_service_server/install.log --single-version-externally-managed install_data
+[1.712s] running egg_info
+[1.746s] writing ../../build/my_service_server/my_service_server.egg-info/PKG-INFO
+[1.746s] writing dependency_links to ../../build/my_service_server/my_service_server.egg-info/dependency_links.txt
+[1.746s] writing entry points to ../../build/my_service_server/my_service_server.egg-info/entry_points.txt
+[1.746s] writing requirements to ../../build/my_service_server/my_service_server.egg-info/requires.txt
+[1.747s] writing top-level names to ../../build/my_service_server/my_service_server.egg-info/top_level.txt
+[1.805s] reading manifest file '../../build/my_service_server/my_service_server.egg-info/SOURCES.txt'
+[1.805s] writing manifest file '../../build/my_service_server/my_service_server.egg-info/SOURCES.txt'
+[1.806s] running build
+[1.806s] running build_py
+[1.806s] copying my_service_server/server_node.py -> /home/gleb/ros2_ws/build/my_service_server/build/lib/my_service_server
+[1.806s] running install
+[1.812s] running install_lib
+[1.840s] copying /home/gleb/ros2_ws/build/my_service_server/build/lib/my_service_server/server_node.py -> /home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages/my_service_server
+[1.841s] byte-compiling /home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages/my_service_server/server_node.py to server_node.cpython-312.pyc
+[1.842s] running install_data
+[1.842s] copying package.xml -> /home/gleb/ros2_ws/install/my_service_server/share/my_service_server
+[1.842s] running install_egg_info
+[1.872s] removing '/home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages/my_service_server-0.0.0-py3.12.egg-info' (and everything under it)
+[1.872s] Copying ../../build/my_service_server/my_service_server.egg-info to /home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages/my_service_server-0.0.0-py3.12.egg-info
+[1.873s] running install_scripts
+[2.048s] Installing velocity_server script to /home/gleb/ros2_ws/install/my_service_server/lib/my_service_server
+[2.049s] writing list of installed files to '/home/gleb/ros2_ws/build/my_service_server/install.log'
+[2.086s] Invoked command in '/home/gleb/ros2_ws/src/my_service_server' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_service_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/talker/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:/home/gleb/ros2_ws/install/listener/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_service_server build --build-base /home/gleb/ros2_ws/build/my_service_server/build install --record /home/gleb/ros2_ws/build/my_service_server/install.log --single-version-externally-managed install_data

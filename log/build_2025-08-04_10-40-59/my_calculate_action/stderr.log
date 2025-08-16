@@ -1,0 +1,5 @@
+  File "/home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/publisher_node.py", line 45
+    except (ValueError, EOFError):
+    ^^^^^^
+SyntaxError: invalid syntax
+

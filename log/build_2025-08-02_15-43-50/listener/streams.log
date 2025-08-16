@@ -1,0 +1,21 @@
+[1.579s] Invoking command in '/home/gleb/ros2_ws/src/listener': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/listener/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/listener/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/listener build --build-base /home/gleb/ros2_ws/build/listener/build install --record /home/gleb/ros2_ws/build/listener/install.log --single-version-externally-managed install_data
+[1.905s] running egg_info
+[1.933s] writing ../../build/listener/listener.egg-info/PKG-INFO
+[1.934s] writing dependency_links to ../../build/listener/listener.egg-info/dependency_links.txt
+[1.934s] writing entry points to ../../build/listener/listener.egg-info/entry_points.txt
+[1.934s] writing requirements to ../../build/listener/listener.egg-info/requires.txt
+[1.934s] writing top-level names to ../../build/listener/listener.egg-info/top_level.txt
+[1.990s] reading manifest file '../../build/listener/listener.egg-info/SOURCES.txt'
+[1.991s] writing manifest file '../../build/listener/listener.egg-info/SOURCES.txt'
+[1.991s] running build
+[1.991s] running build_py
+[1.991s] running install
+[1.998s] running install_lib
+[2.029s] running install_data
+[2.029s] running install_egg_info
+[2.066s] removing '/home/gleb/ros2_ws/install/listener/lib/python3.12/site-packages/listener-0.0.0-py3.12.egg-info' (and everything under it)
+[2.066s] Copying ../../build/listener/listener.egg-info to /home/gleb/ros2_ws/install/listener/lib/python3.12/site-packages/listener-0.0.0-py3.12.egg-info
+[2.067s] running install_scripts
+[2.244s] Installing listener script to /home/gleb/ros2_ws/install/listener/lib/listener
+[2.244s] writing list of installed files to '/home/gleb/ros2_ws/build/listener/install.log'
+[2.292s] Invoked command in '/home/gleb/ros2_ws/src/listener' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/listener/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/listener/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/listener build --build-base /home/gleb/ros2_ws/build/listener/build install --record /home/gleb/ros2_ws/build/listener/install.log --single-version-externally-managed install_data

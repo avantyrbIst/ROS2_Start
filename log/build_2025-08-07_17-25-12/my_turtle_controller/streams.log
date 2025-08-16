@@ -1,0 +1,26 @@
+[3.226s] Invoking command in '/home/gleb/ros2_ws/src/my_turtle_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_turtle_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_controller build --build-base /home/gleb/ros2_ws/build/my_turtle_controller/build install --record /home/gleb/ros2_ws/build/my_turtle_controller/install.log --single-version-externally-managed install_data
+[3.874s] running egg_info
+[3.929s] writing ../../build/my_turtle_controller/my_turtle_controller.egg-info/PKG-INFO
+[3.929s] writing dependency_links to ../../build/my_turtle_controller/my_turtle_controller.egg-info/dependency_links.txt
+[3.929s] writing entry points to ../../build/my_turtle_controller/my_turtle_controller.egg-info/entry_points.txt
+[3.930s] writing requirements to ../../build/my_turtle_controller/my_turtle_controller.egg-info/requires.txt
+[3.931s] writing top-level names to ../../build/my_turtle_controller/my_turtle_controller.egg-info/top_level.txt
+[4.049s] reading manifest file '../../build/my_turtle_controller/my_turtle_controller.egg-info/SOURCES.txt'
+[4.052s] writing manifest file '../../build/my_turtle_controller/my_turtle_controller.egg-info/SOURCES.txt'
+[4.052s] running build
+[4.052s] running build_py
+[4.052s] running install
+[4.066s] running install_lib
+[4.132s] running install_data
+[4.132s] running install_egg_info
+[4.191s] removing '/home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[4.192s] Copying ../../build/my_turtle_controller/my_turtle_controller.egg-info to /home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller-0.0.0-py3.12.egg-info
+[4.194s] running install_scripts
+[4.522s] Installing number_publisher script to /home/gleb/ros2_ws/install/my_turtle_controller/lib/my_turtle_controller
+[4.522s] Installing turtle_action_client script to /home/gleb/ros2_ws/install/my_turtle_controller/lib/my_turtle_controller
+[4.523s] Installing turtle_action_server script to /home/gleb/ros2_ws/install/my_turtle_controller/lib/my_turtle_controller
+[4.523s] Installing turtle_figure8 script to /home/gleb/ros2_ws/install/my_turtle_controller/lib/my_turtle_controller
+[4.524s] Installing turtle_mover script to /home/gleb/ros2_ws/install/my_turtle_controller/lib/my_turtle_controller
+[4.524s] Installing turtle_pose_follower script to /home/gleb/ros2_ws/install/my_turtle_controller/lib/my_turtle_controller
+[4.524s] writing list of installed files to '/home/gleb/ros2_ws/build/my_turtle_controller/install.log'
+[4.599s] Invoked command in '/home/gleb/ros2_ws/src/my_turtle_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_turtle_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_controller build --build-base /home/gleb/ros2_ws/build/my_turtle_controller/build install --record /home/gleb/ros2_ws/build/my_turtle_controller/install.log --single-version-externally-managed install_data

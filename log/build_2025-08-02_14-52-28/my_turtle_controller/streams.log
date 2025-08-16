@@ -1,0 +1,37 @@
+[1.520s] Invoking command in '/home/gleb/ros2_ws/src/my_turtle_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_turtle_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_controller build --build-base /home/gleb/ros2_ws/build/my_turtle_controller/build install --record /home/gleb/ros2_ws/build/my_turtle_controller/install.log --single-version-externally-managed install_data
+[1.829s] running egg_info
+[1.829s] creating ../../build/my_turtle_controller/my_turtle_controller.egg-info
+[1.855s] writing ../../build/my_turtle_controller/my_turtle_controller.egg-info/PKG-INFO
+[1.856s] writing dependency_links to ../../build/my_turtle_controller/my_turtle_controller.egg-info/dependency_links.txt
+[1.856s] writing entry points to ../../build/my_turtle_controller/my_turtle_controller.egg-info/entry_points.txt
+[1.856s] writing requirements to ../../build/my_turtle_controller/my_turtle_controller.egg-info/requires.txt
+[1.856s] writing top-level names to ../../build/my_turtle_controller/my_turtle_controller.egg-info/top_level.txt
+[1.857s] writing manifest file '../../build/my_turtle_controller/my_turtle_controller.egg-info/SOURCES.txt'
+[1.910s] reading manifest file '../../build/my_turtle_controller/my_turtle_controller.egg-info/SOURCES.txt'
+[1.910s] writing manifest file '../../build/my_turtle_controller/my_turtle_controller.egg-info/SOURCES.txt'
+[1.911s] running build
+[1.911s] running build_py
+[1.911s] creating /home/gleb/ros2_ws/build/my_turtle_controller/build
+[1.911s] creating /home/gleb/ros2_ws/build/my_turtle_controller/build/lib
+[1.911s] creating /home/gleb/ros2_ws/build/my_turtle_controller/build/lib/my_turtle_controller
+[1.911s] copying my_turtle_controller/__init__.py -> /home/gleb/ros2_ws/build/my_turtle_controller/build/lib/my_turtle_controller
+[1.912s] copying my_turtle_controller/turtle_mover.py -> /home/gleb/ros2_ws/build/my_turtle_controller/build/lib/my_turtle_controller
+[1.912s] running install
+[1.918s] running install_lib
+[1.945s] creating /home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller
+[1.945s] copying /home/gleb/ros2_ws/build/my_turtle_controller/build/lib/my_turtle_controller/__init__.py -> /home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller
+[1.946s] copying /home/gleb/ros2_ws/build/my_turtle_controller/build/lib/my_turtle_controller/turtle_mover.py -> /home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller
+[1.946s] byte-compiling /home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller/__init__.py to __init__.cpython-312.pyc
+[1.946s] byte-compiling /home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller/turtle_mover.py to turtle_mover.cpython-312.pyc
+[1.947s] running install_data
+[1.947s] creating /home/gleb/ros2_ws/install/my_turtle_controller/share/ament_index
+[1.947s] creating /home/gleb/ros2_ws/install/my_turtle_controller/share/ament_index/resource_index
+[1.948s] creating /home/gleb/ros2_ws/install/my_turtle_controller/share/ament_index/resource_index/packages
+[1.948s] copying resource/my_turtle_controller -> /home/gleb/ros2_ws/install/my_turtle_controller/share/ament_index/resource_index/packages
+[1.948s] copying package.xml -> /home/gleb/ros2_ws/install/my_turtle_controller/share/my_turtle_controller
+[1.948s] running install_egg_info
+[1.976s] Copying ../../build/my_turtle_controller/my_turtle_controller.egg-info to /home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages/my_turtle_controller-0.0.0-py3.12.egg-info
+[1.977s] running install_scripts
+[2.154s] Installing turtle_mover script to /home/gleb/ros2_ws/install/my_turtle_controller/lib/my_turtle_controller
+[2.154s] writing list of installed files to '/home/gleb/ros2_ws/build/my_turtle_controller/install.log'
+[2.194s] Invoked command in '/home/gleb/ros2_ws/src/my_turtle_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_turtle_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_controller build --build-base /home/gleb/ros2_ws/build/my_turtle_controller/build install --record /home/gleb/ros2_ws/build/my_turtle_controller/install.log --single-version-externally-managed install_data

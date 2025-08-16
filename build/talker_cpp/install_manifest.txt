@@ -1,0 +1,16 @@
+/home/gleb/ros2_ws/install/talker_cpp/lib/talker_cpp/talker_node
+/home/gleb/ros2_ws/install/talker_cpp/share/ament_index/resource_index/package_run_dependencies/talker_cpp
+/home/gleb/ros2_ws/install/talker_cpp/share/ament_index/resource_index/parent_prefix_path/talker_cpp
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/ament_prefix_path.sh
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/ament_prefix_path.dsv
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/path.sh
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/environment/path.dsv
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.bash
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.sh
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.zsh
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/local_setup.dsv
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/package.dsv
+/home/gleb/ros2_ws/install/talker_cpp/share/ament_index/resource_index/packages/talker_cpp
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/cmake/talker_cppConfig.cmake
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/cmake/talker_cppConfig-version.cmake
+/home/gleb/ros2_ws/install/talker_cpp/share/talker_cpp/package.xml

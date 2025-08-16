@@ -1,0 +1,7 @@
+[0.299s] Invoking command in '/home/gleb/ros2_ws/build/my_action_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_action_interface -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_action_interface
+[0.561s] -- Configuring incomplete, errors occurred!
+[0.561s] [31mCMake Error at CMakeLists.txt:16:
+[0.561s]   Parse error.  Function missing ending ")".  End of file reached.
+[0.561s] 
+[0.562s] [0m
+[0.586s] Invoked command in '/home/gleb/ros2_ws/build/my_action_interface' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_action_interface -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_action_interface

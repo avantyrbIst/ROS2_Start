@@ -1,0 +1,41 @@
+[1.005s] Invoking command in '/home/gleb/ros2_ws/src/my_calculate_action': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_calculate_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_calculate_action build --build-base /home/gleb/ros2_ws/build/my_calculate_action/build install --record /home/gleb/ros2_ws/build/my_calculate_action/install.log --single-version-externally-managed install_data
+[1.344s] running egg_info
+[1.345s] creating ../../build/my_calculate_action/my_calculate_action.egg-info
+[1.372s] writing ../../build/my_calculate_action/my_calculate_action.egg-info/PKG-INFO
+[1.372s] writing dependency_links to ../../build/my_calculate_action/my_calculate_action.egg-info/dependency_links.txt
+[1.373s] writing entry points to ../../build/my_calculate_action/my_calculate_action.egg-info/entry_points.txt
+[1.373s] writing requirements to ../../build/my_calculate_action/my_calculate_action.egg-info/requires.txt
+[1.373s] writing top-level names to ../../build/my_calculate_action/my_calculate_action.egg-info/top_level.txt
+[1.373s] writing manifest file '../../build/my_calculate_action/my_calculate_action.egg-info/SOURCES.txt'
+[1.429s] reading manifest file '../../build/my_calculate_action/my_calculate_action.egg-info/SOURCES.txt'
+[1.430s] writing manifest file '../../build/my_calculate_action/my_calculate_action.egg-info/SOURCES.txt'
+[1.430s] running build
+[1.431s] running build_py
+[1.431s] creating /home/gleb/ros2_ws/build/my_calculate_action/build
+[1.431s] creating /home/gleb/ros2_ws/build/my_calculate_action/build/lib
+[1.432s] creating /home/gleb/ros2_ws/build/my_calculate_action/build/lib/my_calculate_action
+[1.432s] copying my_calculate_action/__init__.py -> /home/gleb/ros2_ws/build/my_calculate_action/build/lib/my_calculate_action
+[1.432s] copying my_calculate_action/calculate_action_client.py -> /home/gleb/ros2_ws/build/my_calculate_action/build/lib/my_calculate_action
+[1.433s] copying my_calculate_action/calculate_action_server.py -> /home/gleb/ros2_ws/build/my_calculate_action/build/lib/my_calculate_action
+[1.433s] running install
+[1.438s] running install_lib
+[1.466s] creating /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action
+[1.466s] copying /home/gleb/ros2_ws/build/my_calculate_action/build/lib/my_calculate_action/__init__.py -> /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action
+[1.466s] copying /home/gleb/ros2_ws/build/my_calculate_action/build/lib/my_calculate_action/calculate_action_client.py -> /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action
+[1.466s] copying /home/gleb/ros2_ws/build/my_calculate_action/build/lib/my_calculate_action/calculate_action_server.py -> /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action
+[1.467s] byte-compiling /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/__init__.py to __init__.cpython-312.pyc
+[1.467s] byte-compiling /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/calculate_action_client.py to calculate_action_client.cpython-312.pyc
+[1.467s] byte-compiling /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/calculate_action_server.py to calculate_action_server.cpython-312.pyc
+[1.468s] running install_data
+[1.468s] creating /home/gleb/ros2_ws/install/my_calculate_action/share/ament_index
+[1.468s] creating /home/gleb/ros2_ws/install/my_calculate_action/share/ament_index/resource_index
+[1.469s] creating /home/gleb/ros2_ws/install/my_calculate_action/share/ament_index/resource_index/packages
+[1.469s] copying resource/my_calculate_action -> /home/gleb/ros2_ws/install/my_calculate_action/share/ament_index/resource_index/packages
+[1.469s] copying package.xml -> /home/gleb/ros2_ws/install/my_calculate_action/share/my_calculate_action
+[1.469s] running install_egg_info
+[1.498s] Copying ../../build/my_calculate_action/my_calculate_action.egg-info to /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action-0.0.0-py3.12.egg-info
+[1.499s] running install_scripts
+[1.675s] Installing calculate_action_client script to /home/gleb/ros2_ws/install/my_calculate_action/lib/my_calculate_action
+[1.675s] Installing calculate_action_server script to /home/gleb/ros2_ws/install/my_calculate_action/lib/my_calculate_action
+[1.675s] writing list of installed files to '/home/gleb/ros2_ws/build/my_calculate_action/install.log'
+[1.713s] Invoked command in '/home/gleb/ros2_ws/src/my_calculate_action' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_calculate_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_calculate_action build --build-base /home/gleb/ros2_ws/build/my_calculate_action/build install --record /home/gleb/ros2_ws/build/my_calculate_action/install.log --single-version-externally-managed install_data

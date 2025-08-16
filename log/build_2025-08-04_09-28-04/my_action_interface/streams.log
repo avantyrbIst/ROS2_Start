@@ -1,0 +1,234 @@
+[0.313s] Invoking command in '/home/gleb/ros2_ws/build/my_action_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_action_interface -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_action_interface
+[0.887s] -- The C compiler identification is GNU 13.3.0
+[1.402s] -- The CXX compiler identification is GNU 13.3.0
+[1.454s] -- Detecting C compiler ABI info
+[1.748s] -- Detecting C compiler ABI info - done
+[1.758s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.758s] -- Detecting C compile features
+[1.758s] -- Detecting C compile features - done
+[1.777s] -- Detecting CXX compiler ABI info
+[1.984s] -- Detecting CXX compiler ABI info - done
+[1.994s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.995s] -- Detecting CXX compile features
+[1.996s] -- Detecting CXX compile features - done
+[2.029s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.439s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.848s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[3.933s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.524s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.601s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[5.429s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[6.079s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.933s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.944s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[7.129s] -- Found PythonExtra: /usr/bin/python3  
+[7.716s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[7.783s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[7.814s] -- Added test 'lint_cmake' to check CMake code style
+[7.816s] -- Added test 'xmllint' to check XML markup files
+[7.820s] -- Configuring done (7.5s)
+[7.859s] -- Generating done (0.0s)
+[7.871s] -- Build files have been written to: /home/gleb/ros2_ws/build/my_action_interface
+[7.887s] Invoked command in '/home/gleb/ros2_ws/build/my_action_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gleb/ros2_ws/src/my_action_interface -DCMAKE_INSTALL_PREFIX=/home/gleb/ros2_ws/install/my_action_interface
+[7.889s] Invoking command in '/home/gleb/ros2_ws/build/my_action_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_action_interface -- -j12 -l12
+[7.969s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[7.979s] [  2%] Built target ament_cmake_python_copy_my_action_interface
+[8.190s] [  2%] Built target my_action_interface__rosidl_generator_type_description
+[8.202s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[8.231s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[8.236s] running egg_info
+[8.237s] creating my_action_interface.egg-info
+[8.263s] writing my_action_interface.egg-info/PKG-INFO
+[8.264s] writing dependency_links to my_action_interface.egg-info/dependency_links.txt
+[8.264s] writing top-level names to my_action_interface.egg-info/top_level.txt
+[8.264s] writing manifest file 'my_action_interface.egg-info/SOURCES.txt'
+[8.344s] reading manifest file 'my_action_interface.egg-info/SOURCES.txt'
+[8.345s] writing manifest file 'my_action_interface.egg-info/SOURCES.txt'
+[8.380s] [  8%] Built target ament_cmake_python_build_my_action_interface_egg
+[8.642s] [  8%] Built target my_action_interface__cpp
+[8.657s] [ 11%] [32mBuilding C object CMakeFiles/my_action_interface__rosidl_generator_c.dir/rosidl_generator_c/my_action_interface/action/detail/summ_calculate__description.c.o[0m
+[8.657s] [ 17%] [32mBuilding C object CMakeFiles/my_action_interface__rosidl_generator_c.dir/rosidl_generator_c/my_action_interface/action/detail/summ_calculate__functions.c.o[0m
+[8.657s] [ 17%] [32mBuilding C object CMakeFiles/my_action_interface__rosidl_generator_c.dir/rosidl_generator_c/my_action_interface/action/detail/summ_calculate__type_support.c.o[0m
+[8.815s] [ 20%] [32m[1mLinking C shared library libmy_action_interface__rosidl_generator_c.so[0m
+[8.869s] [ 20%] Built target my_action_interface__rosidl_generator_c
+[8.880s] [ 26%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[8.880s] [ 26%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[8.882s] [ 29%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[8.884s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[8.886s] [ 38%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.886s] [ 38%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[9.182s] [ 41%] [32mBuilding CXX object CMakeFiles/my_action_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_action_interface/action/summ_calculate__type_support.cpp.o[0m
+[9.198s] [ 44%] [32mBuilding CXX object CMakeFiles/my_action_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_action_interface/action/summ_calculate__type_support.cpp.o[0m
+[9.243s] [ 47%] [32mBuilding CXX object CMakeFiles/my_action_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_action_interface/action/detail/summ_calculate__type_support.cpp.o[0m
+[9.248s] [ 50%] [32m[1mLinking CXX shared library libmy_action_interface__rosidl_typesupport_c.so[0m
+[9.268s] [ 52%] [32mBuilding C object CMakeFiles/my_action_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_action_interface/action/detail/summ_calculate__type_support.c.o[0m
+[9.298s] [ 52%] Built target my_action_interface__rosidl_typesupport_c
+[9.350s] [ 55%] [32m[1mLinking C shared library libmy_action_interface__rosidl_typesupport_introspection_c.so[0m
+[9.366s] [ 58%] [32mBuilding CXX object CMakeFiles/my_action_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_action_interface/action/detail/dds_fastrtps/summ_calculate__type_support.cpp.o[0m
+[9.388s] [ 58%] Built target my_action_interface__rosidl_typesupport_introspection_c
+[9.438s] [ 61%] [32mBuilding CXX object CMakeFiles/my_action_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_action_interface/action/detail/summ_calculate__type_support_c.cpp.o[0m
+[9.932s] [ 64%] [32m[1mLinking CXX shared library libmy_action_interface__rosidl_typesupport_cpp.so[0m
+[9.972s] [ 67%] [32m[1mLinking CXX shared library libmy_action_interface__rosidl_typesupport_introspection_cpp.so[0m
+[10.034s] [ 70%] [32m[1mLinking CXX shared library libmy_action_interface__rosidl_typesupport_fastrtps_c.so[0m
+[10.048s] [ 70%] Built target my_action_interface__rosidl_typesupport_cpp
+[10.079s] [ 70%] Built target my_action_interface__rosidl_typesupport_introspection_cpp
+[10.103s] [ 70%] Built target my_action_interface__rosidl_typesupport_fastrtps_c
+[10.343s] [ 73%] [32m[1mLinking CXX shared library libmy_action_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[10.447s] [ 73%] Built target my_action_interface__rosidl_typesupport_fastrtps_cpp
+[10.481s] [ 73%] Built target my_action_interface
+[10.508s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[11.205s] [ 76%] Built target my_action_interface__py
+[11.239s] [ 79%] [32mBuilding C object CMakeFiles/my_action_interface__rosidl_generator_py.dir/rosidl_generator_py/my_action_interface/action/_summ_calculate_s.c.o[0m
+[11.455s] [ 82%] [32m[1mLinking C shared library libmy_action_interface__rosidl_generator_py.so[0m
+[11.524s] [ 82%] Built target my_action_interface__rosidl_generator_py
+[11.546s] [ 88%] [32mBuilding C object CMakeFiles/my_action_interface_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/my_action_interface/_my_action_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[11.546s] [ 88%] [32mBuilding C object CMakeFiles/my_action_interface_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/my_action_interface/_my_action_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[11.550s] [ 91%] [32mBuilding C object CMakeFiles/my_action_interface_s__rosidl_typesupport_c.dir/rosidl_generator_py/my_action_interface/_my_action_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[11.680s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/my_action_interface/my_action_interface_s__rosidl_typesupport_introspection_c.so[0m
+[11.680s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/my_action_interface/my_action_interface_s__rosidl_typesupport_fastrtps_c.so[0m
+[11.683s] [100%] [32m[1mLinking C shared module rosidl_generator_py/my_action_interface/my_action_interface_s__rosidl_typesupport_c.so[0m
+[11.719s] [100%] Built target my_action_interface_s__rosidl_typesupport_introspection_c
+[11.719s] [100%] Built target my_action_interface_s__rosidl_typesupport_c
+[11.724s] [100%] Built target my_action_interface_s__rosidl_typesupport_fastrtps_c
+[11.740s] Invoked command in '/home/gleb/ros2_ws/build/my_action_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gleb/ros2_ws/build/my_action_interface -- -j12 -l12
+[11.741s] Invoking command in '/home/gleb/ros2_ws/build/my_action_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_action_interface
+[11.759s] -- Install configuration: ""
+[11.759s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/ament_index/resource_index/rosidl_interfaces/my_action_interface
+[11.759s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/action/SummCalculate.json
+[11.760s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface
+[11.760s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action
+[11.760s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/summ_calculate.h
+[11.760s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail
+[11.760s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__functions.c
+[11.761s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__type_support.c
+[11.761s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__description.c
+[11.761s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__type_support.h
+[11.761s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__functions.h
+[11.762s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__struct.h
+[11.762s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg
+[11.762s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg/rosidl_generator_c__visibility_control.h
+[11.762s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/library_path.sh
+[11.762s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/library_path.dsv
+[11.763s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_generator_c.so
+[11.763s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_generator_c.so" to ""
+[11.763s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface
+[11.763s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action
+[11.763s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail
+[11.764s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__rosidl_typesupport_fastrtps_c.h
+[11.764s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg
+[11.764s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[11.764s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_fastrtps_c.so
+[11.765s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_fastrtps_c.so" to ""
+[11.765s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface
+[11.765s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action
+[11.765s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail
+[11.766s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__type_support.c
+[11.766s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__rosidl_typesupport_introspection_c.h
+[11.766s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg
+[11.766s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[11.766s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_introspection_c.so
+[11.767s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_introspection_c.so" to ""
+[11.767s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_c.so
+[11.767s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_c.so" to ""
+[11.767s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface
+[11.767s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action
+[11.768s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/summ_calculate.hpp
+[11.768s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail
+[11.768s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__traits.hpp
+[11.768s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__type_support.hpp
+[11.768s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__struct.hpp
+[11.769s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__builder.hpp
+[11.769s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg
+[11.769s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[11.769s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface
+[11.770s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action
+[11.770s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail
+[11.770s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__rosidl_typesupport_fastrtps_cpp.hpp
+[11.770s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/dds_fastrtps
+[11.771s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg
+[11.771s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[11.771s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_fastrtps_cpp.so
+[11.771s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+[11.771s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface
+[11.772s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action
+[11.772s] -- Up-to-date: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail
+[11.772s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__type_support.cpp
+[11.773s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/include/my_action_interface/my_action_interface/action/detail/summ_calculate__rosidl_typesupport_introspection_cpp.hpp
+[11.773s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_introspection_cpp.so
+[11.773s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_introspection_cpp.so" to ""
+[11.773s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_cpp.so
+[11.774s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_typesupport_cpp.so" to ""
+[11.774s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/pythonpath.sh
+[11.774s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/pythonpath.dsv
+[11.774s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface-0.0.0-py3.12.egg-info
+[11.774s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface-0.0.0-py3.12.egg-info/dependency_links.txt
+[11.775s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface-0.0.0-py3.12.egg-info/SOURCES.txt
+[11.775s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface-0.0.0-py3.12.egg-info/PKG-INFO
+[11.775s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface-0.0.0-py3.12.egg-info/top_level.txt
+[11.775s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface
+[11.775s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/__init__.py
+[11.776s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_introspection_c.so
+[11.776s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/_my_action_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[11.776s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/action
+[11.776s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/action/__init__.py
+[11.776s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/action/_summ_calculate.py
+[11.777s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/action/_summ_calculate_s.c
+[11.777s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/_my_action_interface_s.ep.rosidl_typesupport_c.c
+[11.777s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_c.so
+[11.777s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/_my_action_interface_s.ep.rosidl_typesupport_introspection_c.c
+[11.777s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_fastrtps_c.so
+[11.831s] Listing '/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface'...
+[11.831s] Compiling '/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/__init__.py'...
+[11.831s] Listing '/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/action'...
+[11.831s] Compiling '/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/action/__init__.py'...
+[11.832s] Compiling '/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/action/_summ_calculate.py'...
+[11.838s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_fastrtps_c.so
+[11.839s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_fastrtps_c.so" to ""
+[11.840s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_introspection_c.so
+[11.841s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_introspection_c.so" to ""
+[11.842s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_c.so
+[11.843s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/python3.12/site-packages/my_action_interface/my_action_interface_s__rosidl_typesupport_c.so" to ""
+[11.843s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_generator_py.so
+[11.844s] -- Set non-toolchain portion of runtime path of "/home/gleb/ros2_ws/install/my_action_interface/lib/libmy_action_interface__rosidl_generator_py.so" to ""
+[11.844s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/action/SummCalculate.idl
+[11.845s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/action/SummCalculate.action
+[11.845s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/ament_index/resource_index/package_run_dependencies/my_action_interface
+[11.845s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/ament_index/resource_index/parent_prefix_path/my_action_interface
+[11.846s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/ament_prefix_path.sh
+[11.846s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/ament_prefix_path.dsv
+[11.846s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/path.sh
+[11.847s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/environment/path.dsv
+[11.847s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/local_setup.bash
+[11.848s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/local_setup.sh
+[11.849s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/local_setup.zsh
+[11.849s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/local_setup.dsv
+[11.850s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/package.dsv
+[11.850s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/ament_index/resource_index/packages/my_action_interface
+[11.851s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_generator_cExport.cmake
+[11.852s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_generator_cExport-noconfig.cmake
+[11.852s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[11.852s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[11.853s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_introspection_cExport.cmake
+[11.853s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[11.854s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_cExport.cmake
+[11.854s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_cExport-noconfig.cmake
+[11.855s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_generator_cppExport.cmake
+[11.855s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[11.855s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[11.856s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_introspection_cppExport.cmake
+[11.856s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[11.856s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_cppExport.cmake
+[11.857s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interface__rosidl_typesupport_cppExport-noconfig.cmake
+[11.857s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_generator_pyExport.cmake
+[11.857s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/export_my_action_interface__rosidl_generator_pyExport-noconfig.cmake
+[11.858s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/rosidl_cmake-extras.cmake
+[11.858s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[11.858s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[11.859s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[11.859s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/ament_cmake_export_targets-extras.cmake
+[11.859s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[11.860s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[11.860s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interfaceConfig.cmake
+[11.861s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/cmake/my_action_interfaceConfig-version.cmake
+[11.861s] -- Installing: /home/gleb/ros2_ws/install/my_action_interface/share/my_action_interface/package.xml
+[11.867s] Invoked command in '/home/gleb/ros2_ws/build/my_action_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gleb/ros2_ws/install/my_service_client:/home/gleb/ros2_ws/install/my_service_server:/home/gleb/ros2_ws/install/my_turtle_controller:/home/gleb/ros2_ws/install/talker:/home/gleb/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gleb/ros2_ws/build/my_action_interface

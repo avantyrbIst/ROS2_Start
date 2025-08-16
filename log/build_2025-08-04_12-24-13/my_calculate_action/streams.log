@@ -1,0 +1,23 @@
+[2.974s] Invoking command in '/home/gleb/ros2_ws/src/my_calculate_action': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_calculate_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_calculate_action build --build-base /home/gleb/ros2_ws/build/my_calculate_action/build install --record /home/gleb/ros2_ws/build/my_calculate_action/install.log --single-version-externally-managed install_data
+[3.358s] running egg_info
+[3.388s] writing ../../build/my_calculate_action/my_calculate_action.egg-info/PKG-INFO
+[3.389s] writing dependency_links to ../../build/my_calculate_action/my_calculate_action.egg-info/dependency_links.txt
+[3.389s] writing entry points to ../../build/my_calculate_action/my_calculate_action.egg-info/entry_points.txt
+[3.389s] writing requirements to ../../build/my_calculate_action/my_calculate_action.egg-info/requires.txt
+[3.390s] writing top-level names to ../../build/my_calculate_action/my_calculate_action.egg-info/top_level.txt
+[3.452s] reading manifest file '../../build/my_calculate_action/my_calculate_action.egg-info/SOURCES.txt'
+[3.453s] writing manifest file '../../build/my_calculate_action/my_calculate_action.egg-info/SOURCES.txt'
+[3.453s] running build
+[3.453s] running build_py
+[3.453s] running install
+[3.463s] running install_lib
+[3.494s] running install_data
+[3.494s] running install_egg_info
+[3.524s] removing '/home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action-0.0.0-py3.12.egg-info' (and everything under it)
+[3.525s] Copying ../../build/my_calculate_action/my_calculate_action.egg-info to /home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action-0.0.0-py3.12.egg-info
+[3.526s] running install_scripts
+[3.721s] Installing calculate_action_client script to /home/gleb/ros2_ws/install/my_calculate_action/lib/my_calculate_action
+[3.722s] Installing calculate_action_server script to /home/gleb/ros2_ws/install/my_calculate_action/lib/my_calculate_action
+[3.722s] Installing number_publisher script to /home/gleb/ros2_ws/install/my_calculate_action/lib/my_calculate_action
+[3.722s] writing list of installed files to '/home/gleb/ros2_ws/build/my_calculate_action/install.log'
+[3.766s] Invoked command in '/home/gleb/ros2_ws/src/my_calculate_action' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gleb/ros2_ws/build/my_calculate_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gleb/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_calculate_action build --build-base /home/gleb/ros2_ws/build/my_calculate_action/build install --record /home/gleb/ros2_ws/build/my_calculate_action/install.log --single-version-externally-managed install_data
